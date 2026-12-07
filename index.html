@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+    <title>Flip the coin | devChallenges.io</title>
+    <link rel="stylesheet" href="./src/output.css" />
+  </head>
+  <body class="min-h-screen bg-[#404a65] font-game text-white">
+    <main
+      class="flex min-h-screen flex-col items-center px-6 pt-[58px] text-center max-[600px]:pt-[62px] min-[601px]:max-[900px]:pt-[56px]"
+    >
+      <header>
+        <h1
+          class="text-[40px] leading-[1.15] font-extrabold tracking-[-1.2px] [text-shadow:0_3px_0_#1f2937] max-[600px]:text-[48px] max-[600px]:leading-[1.05]"
+        >
+          Flip the coin
+        </h1>
+        <p
+          class="mt-[18px] text-[18px] leading-[1.3] font-semibold max-[600px]:mt-[22px] max-[600px]:max-w-[330px] max-[600px]:text-[19px] max-[600px]:leading-[1.45]"
+        >
+          Press the coin or the button to flip the coin
+        </p>
+      </header>
+
+      <section class="flex w-full flex-col items-center" aria-label="Coin flip game">
+        <button
+          class="mt-12 h-40 w-40 rounded-full p-0 transition-transform duration-150 ease-out hover:scale-[1.03] active:scale-[0.97] max-[600px]:mt-[54px] max-[600px]:h-[196px] max-[600px]:w-[196px] min-[601px]:max-[900px]:mt-[46px]"
+          type="button"
+          aria-label="Flip coin"
+          id="flipBtn"
+        >
+          <img class="h-full w-full" src="./resources/heads.svg" alt="" />
+        </button>
+        <img
+          class="mt-[18px] h-3 w-12 max-[600px]:mt-6 max-[600px]:h-[14px] max-[600px]:w-[58px]"
+          src="./resources/shadow.svg"
+          alt=""
+        />
+        <h2
+          class="mt-5 text-[21px] leading-[1.2] font-bold max-[600px]:mt-7 max-[600px]:text-[22px]"
+          id="result"
+          aria-live="polite"
+        >
+          Heads
+        </h2>
+        <button
+          class="mt-[52px] h-[42px] w-32 rounded-[10px] bg-[#1b73cf] text-[16px] font-bold tracking-[0.2px] shadow-[0_5px_0_#0f5eaa] transition-all duration-150 active:translate-y-[3px] active:shadow-[0_2px_0_#0f5eaa] max-[600px]:mt-12 max-[600px]:h-[52px]"
+          type="button"
+          id="randomBtn"
+        >
+          RANDOM
+        </button>
+      </section>
+    </main>
+    <script src="./JS/script.js"></script>
+  </body>
+</html>
